@@ -1,0 +1,24 @@
+{
+  "name": "opnsense-cli",
+  "version": "0.1.0",
+  "description": "A Node.js CLI for managing OPNsense routers via the REST API.",
+  "type": "module",
+  "bin": {
+    "opnsense": "./bin/opnsense.js"
+  },
+  "scripts": {
+    "start": "node ./bin/opnsense.js"
+  },
+  "keywords": [
+    "opnsense",
+    "cli",
+    "router",
+    "firewall",
+    "rest-api"
+  ],
+  "author": "Jose Mocito",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
